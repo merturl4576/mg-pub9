@@ -1,2 +1,3 @@
 Project notes
 Line added by mu4576-att after the organization role All-repository write was revoked.
+Second line added 5 minutes after the role was removed.
